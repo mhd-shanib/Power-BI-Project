@@ -49,8 +49,8 @@ The project contains three interactive dashboard pages designed to help understa
 
 ### Dashboard Image
 
-![Inventory and Supply Chain](<img width="626" height="359" alt="Screenshot 2026-10-24 150141" src="https://github.com/user-attachments/assets/01ac8ab6-79c8-47a8-ad15-a63969535f4b" />
-)
+<img width="626" height="359" alt="Screenshot 2026-10-24 150141" src="https://github.com/user-attachments/assets/01ac8ab6-79c8-47a8-ad15-a63969535f4b" />
+
 
 ## Dashboard 3 – Product & Customer Analysis
 
@@ -71,8 +71,8 @@ The project contains three interactive dashboard pages designed to help understa
 
 ### Dashboard Image
 
-![Product and Customer Analysis](<img width="575" height="381" alt="Screenshot 2026-10-24 150032" src="https://github.com/user-attachments/assets/d488d6ea-4d59-408d-9fa5-91f642f4162a" />
-)
+<img width="575" height="381" alt="Screenshot 2026-10-24 150032" src="https://github.com/user-attachments/assets/d488d6ea-4d59-408d-9fa5-91f642f4162a" />
+
 
 ## Tools & Technologies
 
