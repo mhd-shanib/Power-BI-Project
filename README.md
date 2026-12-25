@@ -27,8 +27,8 @@ The project contains three interactive dashboard pages designed to help understa
 
 ### Dashboard Image
 
-![Executive Overview](<img width="575" height="374" alt="Screenshot 2026-10-24 150214" src="https://github.com/user-attachments/assets/3b0134d3-9641-4b24-95c9-ff4831aa70ac" />
-)
+<img width="575" height="374" alt="Screenshot 2026-10-24 150214" src="https://github.com/user-attachments/assets/3b0134d3-9641-4b24-95c9-ff4831aa70ac" />
+
 
 ## Dashboard 2 – Inventory & Supply Chain
 
