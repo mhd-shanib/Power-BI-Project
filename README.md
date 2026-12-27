@@ -1,6 +1,6 @@
 ---
 
-# Project 2 – Supply Chain Analytics Dashboard
+# Project  – Supply Chain Analytics Dashboard
 
 ## Project Overview
 
